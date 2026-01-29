@@ -1,7 +1,14 @@
 .body {
-  background-color: #DDEEFF;
+  background-color: #F6F1EB;
+}
+.p h1 h2 h3 {
+  color: #2b391f;
 }
 
+.button {
+  background-color: #81865e;
+  color: #fafafa;
+}
 .img {
   border-radius: 24px;
 }
